@@ -4,9 +4,9 @@
   "latest": "Is Wrapping or Bridging Crypto Taxable? Canada, US, UK and EU Rules",
   "posts": 61
  },
- "commits": 2125,
+ "commits": 2131,
  "contributed": 5,
- "contributions": 2176,
+ "contributions": 2182,
  "created": "2020-02-22T07:12:35Z",
  "deletions": 16310,
  "followers": 2,
@@ -93,7 +93,7 @@
    "commits": 1,
    "deletions": 0,
    "max": 10000,
-   "oid": "0bf834efce19ea865ff337fbb7ec706eb56b0274"
+   "oid": "bd7e190724d67347b34a56cf7815c060175b5451"
   },
   "nemanull/perp-walkforward": {
    "additions": 18744,
@@ -117,8 +117,8 @@
    "oid": "eb941420fc569a5ad14678bd3e5eb4d5d876e12b"
   }
  },
- "past_year": 1415,
+ "past_year": 1421,
  "repos": 10,
  "stars": 0,
- "updated": "2026-12-08T19:31:43+00:00"
+ "updated": "2026-12-09T22:27:42+00:00"
 }
