@@ -93,7 +93,7 @@
    "commits": 1,
    "deletions": 0,
    "max": 10000,
-   "oid": "5d4f7bed41a8f2017bc3645c256dba54cb46b8ff"
+   "oid": "1e9e4bab4cbed61041ceb96212f5ddbbf9b6d006"
   },
   "nemanull/perp-walkforward": {
    "additions": 18744,
@@ -120,5 +120,5 @@
  "past_year": 1428,
  "repos": 10,
  "stars": 0,
- "updated": "2026-12-11T00:11:57+00:00"
+ "updated": "2026-12-12T00:31:06+00:00"
 }
